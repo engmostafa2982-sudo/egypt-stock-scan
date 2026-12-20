@@ -1,0 +1,233 @@
+code,name,price,trend,momentum,volatility,volume,sr,pattern,sentiment,raw,adj,final,zone,action,weekly_raw,g5,g10,ext,rsi,dist_flags,mct,sector,mcap,avgvol
+SNFC,Sharkia National Food,12.36,18,8,7,18,7,8,5,71,5.0,79.0,Strong,Enter w/ confidence,72,2.6,8.3,5.5,72.6,1,,nan,nan,nan
+TWSA,TAWASOA For Factoring,7.79,18,7,8,18,4,2,5,62,-6.0,61.0,Moderate,Enter w/ caution,51,28.8,27.7,19.7,74.6,2,,nan,nan,nan
+GIHD,Gharbia Islamic Housing Development,53.0,11,12,7,15,4,4,5,58,2.0,60.0,Moderate,Enter w/ caution,42,-2.7,9.5,5.3,55.3,1,,nan,nan,nan
+UASG,United Arab Shipping,0.64,11,7,11,10,4,4,3,50,0.0,58.0,Moderate,🔥 COILED: Enter w/ caution,35,0.0,0.0,0.7,51.9,0,,nan,nan,nan
+DCRC,Delta Construction & Rebuilding,265.0,13,7,11,7,6,2,3,49,0.0,57.0,Moderate,🔥 COILED: Enter w/ caution,54,0.0,0.0,1.7,54.3,0,,nan,nan,nan
+EITP,Egyptian International Tourism Projects,13.76,12,7,11,10,4,2,3,49,0.0,57.0,Moderate,🔥 COILED: Enter w/ caution,34,0.0,0.0,0.7,51.9,0,,nan,nan,nan
+IRAX,EL Ezz Aldekhela Steel - Alexandria,1251,13,7,11,9,4,2,3,49,0.0,57.0,Moderate,🔥 COILED: Enter w/ caution,34,0.0,0.0,0.0,51.9,0,,nan,nan,nan
+APPC,Advanced Pharmaceutical Packaging Co. (APP),2.33,11,7,11,10,4,2,3,48,0.0,56.0,Moderate,🔥 COILED: Enter w/ caution,36,0.0,0.0,0.6,51.9,0,,nan,nan,nan
+GTHE,Global Telecom Holding,4.9,8,7,11,10,4,4,3,47,0.0,55.0,Moderate,🔥 COILED: Enter w/ caution,34,0.0,0.0,0.3,51.8,0,,nan,nan,nan
+ACRO,Acrow Misr,127.52,9,7,11,9,4,2,3,45,0.0,53.0,Weak,🔥 COILED: Watchlist only,46,0.0,0.0,0.4,51.9,0,,nan,nan,nan
+ACGC,Arab Cotton Ginning,13.6,7,12,10,12,4,0,3,48,4.0,53,Weak,🔥 COILED: Watchlist only,51,-0.7,0.4,0.4,51.4,0,,nan,nan,nan
+GTEX,GTEX For Commercial And Industrial,0.041,11,7,10,12,5,2,3,50,0.0,53.0,Weak,Watchlist only,46,0.0,0.0,0.4,69.8,0,,nan,nan,nan
+ICID,International Co For Investment & Development,19.0,17,4,6,17,5,3,5,57,-4.0,53.0,Weak,Watchlist only,57,7.5,6.7,5.7,65.0,0,,nan,nan,nan
+CPME,Catalyst Partners Middle East ,36.0,9,16,10,4,3,7,5,54,-6.0,51.0,Weak,Watchlist only,51,2.6,0.0,1.9,52.3,1,,nan,nan,nan
+ELNA,El Nasr For Manufacturing Agricultural Crops,41.28,14,3,8,12,7,1,3,48,0.0,51.0,Weak,Watchlist only,50,0.0,0.0,0.2,60.6,0,,nan,nan,nan
+MEGM,Middle East Glass Manufacturing,43.92,13,6,12,7,6,2,3,49,-3.0,51.0,Weak,🔥 COILED: Watchlist only,42,0.0,0.0,2.9,77.7,0,,nan,nan,nan
+MOIL,Maridive & oil services,0.672,9,5,9,10,3,3,3,42,2.0,49.0,Weak,🔥 COILED: Watchlist only,58,0.3,-1.2,0.0,50.2,1,,nan,nan,nan
+SAUD,Al Baraka Bank Egypt,23.39,16,15,4,10,4,2,3,54,-3.0,49.0,Weak,Watchlist only,49,-1.3,6.8,2.4,57.1,0,,nan,nan,nan
+AIVCB,Al Arafa Investment And Consulting in EGP,2.22,13,6,11,7,4,2,3,46,-3.0,48.0,Weak,🔥 COILED: Watchlist only,50,0.0,0.0,3.7,77.3,0,,nan,nan,nan
+ARAB,Arab Developers Holding,0.279,17,7,2,7,5,7,5,50,-2.0,48.0,Weak,Watchlist only,66,6.1,3.3,4.9,58.5,1,,nan,nan,nan
+CCRS,Gulf Canadian Real Estate Investment Co.,2.26,15,5,4,10,5,1,5,45,0.0,48.0,Weak,Watchlist only,41,-5.8,3.7,1.3,53.5,0,,nan,nan,nan
+EDBM,The Egyptian Company for Construction Development-Lift Slab,0.71,7,6,11,10,3,4,3,44,0.0,47.0,Weak,Watchlist only,33,0.0,0.0,0.0,31.7,0,,nan,nan,nan
+ETEL,Telecom Egypt,143.0,16,13,9,5,4,7,5,59,-10.0,47.0,Weak,Watchlist only,52,5.9,9.4,5.3,61.7,2,,nan,nan,nan
+AMPI,Al Moasher for Programming and Information Dissemination,2.72,17,6,6,15,5,2,5,56,-11.0,46.0,Weak,Watchlist only,53,18.3,18.3,12.0,76.1,2,,nan,nan,nan
+FAIT,Faisal Islamic Bank of Egypt - In EGP,47.41,9,6,4,10,7,0,5,41,0.0,46.0,Weak,🔥 COILED: Watchlist only,54,-1.3,-0.4,0.2,53.5,0,,nan,nan,nan
+VERT,Vertika for Industry & Trade,3.47,6,13,3,12,4,2,2,42,4.0,46.0,Weak,Watchlist only,18,14.9,4.8,-1.7,43.9,1,,nan,nan,nan
+IBCT,International Business Corporation For Trading and Agencies,10.18,4,6,6,12,4,3,5,40,4.0,45.0,Weak,Watchlist only,23,0.0,1.9,0.0,48.8,1,,nan,nan,nan
+MPCO,Mansourah Poultry,2.18,12,5,3,14,3,2,5,44,0.0,44.0,Weak,Watchlist only,49,-1.4,9.0,4.0,59.4,1,,nan,nan,nan
+RAKT,Rakta Paper Manufacturing,22.35,11,8,3,12,7,0,3,44,-3.0,44.0,Weak,Watchlist only,48,0.0,4.6,0.8,53.0,0,,nan,nan,nan
+AREHA,Egyptian Real Estate Group Bearer Shares,11.72,13,6,11,10,6,2,3,51,-13.0,43.0,Weak,🔥 COILED: Watchlist only,45,0.0,0.0,4.2,96.7,0,,nan,nan,nan
+ETRS,Egyptian Transport & Commercial Services Co. -EGYTRANS NOSCO,11.14,13,12,6,7,5,0,3,46,-1.0,43.0,Weak,Watchlist only,48,-4.0,1.3,0.3,52.1,0,,nan,nan,nan
+NEDA,Northern Upper Egypt Development & Agricultural Production,2.46,5,6,8,10,5,4,3,41,-1.0,43.0,Weak,Watchlist only,24,0.0,0.0,-0.1,41.1,0,,nan,nan,nan
+MATD,Marsa Marsa Alam For Tourism Development,5.05,18,4,3,15,1,4,5,50,-8.0,42.0,Weak,Watchlist only,53,4.8,2.9,2.2,56.1,0,,nan,nan,nan
+MHOT,Misr Hotels,15.14,6,6,7,10,4,3,3,39,2.0,42.0,Weak,Watchlist only,20,-2.9,-5.1,-1.9,43.2,0,,nan,nan,nan
+COMI,Commercial International Bank-Egypt (CIB),126.47,6,11,9,3,8,1,3,41,-6.0,41.0,Weak,🔥 COILED: Watchlist only,29,0.8,0.4,0.8,52.9,0,,nan,nan,nan
+EFID,Edita Food Industries S.A.E,21.6,8,10,10,14,6,2,4,54,-11.0,41.0,Weak,Watchlist only,35,1.4,2.9,2.9,57.1,0,,nan,nan,nan
+FWRY,Fawry For Banking Technology And Electronic Payment,17.9,8,11,2,11,4,4,5,45,-8.0,41.0,Weak,Watchlist only,27,-3.2,0.0,0.6,51.3,0,,nan,nan,nan
+QNBA,Qatar National Bank,56.37,8,12,7,4,4,3,3,41,-6.0,41.0,Weak,Watchlist only,41,1.4,-1.1,1.2,53.7,0,,nan,nan,nan
+QNBE,Qatar Natl Bank,56.37,8,12,7,4,4,3,3,41,-6.0,41.0,Weak,Watchlist only,41,1.4,-1.1,1.2,53.7,0,,nan,nan,nan
+RTVC,Remco for Touristic Villages Construction,3.11,8,6,6,10,4,1,3,38,2.0,41.0,Weak,🔥 COILED: Watchlist only,19,0.0,0.0,0.2,49.7,0,,nan,nan,nan
+UNIT,United Housing & Development,16.16,5,9,5,10,4,0,5,38,2.0,41.0,Weak,Watchlist only,31,-1.5,-3.0,-0.6,47.4,1,,nan,nan,nan
+PHTV,Pyramisa Hotels,335.0,9,4,8,8,3,1,4,37,0.0,40.0,Weak,Watchlist only,38,-2.4,0.0,-0.1,50.6,0,,nan,nan,nan
+ZEOT,Extracted Oils,12.86,13,8,9,7,5,2,3,47,-10.0,40.0,Weak,Watchlist only,42,-2.1,-0.2,1.0,53.5,0,,nan,nan,nan
+AJWA,AJWA for Food Industries company Egypt,304.68,14,3,4,15,5,4,5,50,-12.0,38.0,Poor,Stay away,54,-0.1,-6.2,2.5,60.1,0,,nan,nan,nan
+BIDI,El Badr Investment And Development BID,2.12,12,6,11,7,3,6,3,48,-13.0,38.0,Poor,Stay away,57,0.0,0.0,0.0,93.7,0,,nan,nan,nan
+ESRS,Ezz Steel,141.0,14,4,7,8,5,4,3,45,-10.0,38.0,Poor,Stay away,44,0.0,0.0,0.1,53.1,0,,nan,nan,nan
+SPHT,El Shams Pyramids For Hotels& Touristic Projects,1.42,7,3,9,8,5,2,3,37,-3.0,37.0,Poor,Stay away,15,0.0,0.0,-0.0,0.0,0,,nan,nan,nan
+UNIP,Universal For Paper and Packaging Materials (Unipack,0.298,2,10,2,10,5,4,2,35,4.0,37.0,Poor,Stay away,20,-4.2,-8.0,-3.1,43.9,0,,nan,nan,nan
+AMII,Arabian Metal Industries And Industrial Investments,8.22,6,6,4,9,0,4,2,31,0.0,36.0,Poor,🔥 COILED: Stay away,22,-12.0,1.6,-4.4,44.3,0,,nan,nan,nan
+ARVA,Arab Valves Company,8.22,6,6,4,9,0,4,2,31,0.0,36.0,Poor,🔥 COILED: Stay away,22,-12.0,1.6,-4.4,44.3,0,,nan,nan,nan
+COPR,Copper For Commercial Investment & Real Estate Development,0.447,13,9,3,0,9,4,5,43,-8.0,36.0,Poor,Stay away,49,0.2,-5.7,1.5,52.2,0,,nan,nan,nan
+MIPH,Minapharm Pharmaceuticals,767.53,5,6,9,7,5,1,3,36,-3.0,36.0,Poor,Stay away,33,0.0,-2.0,-0.6,46.6,0,,nan,nan,nan
+INFI,Ismailia National Food Industries,140.1,10,12,4,3,9,0,2,40,-8.0,35.0,Poor,Stay away,39,-1.2,6.8,1.7,52.5,1,,nan,nan,nan
+CNFN,Contact Financial Holding,3.85,3,10,2,10,4,2,3,34,-1.0,34.0,Poor,Stay away,25,0.3,-4.2,-0.5,47.6,0,,nan,nan,nan
+TMGH,T M G Holding,83.8,4,7,1,11,5,4,4,36,-1.0,33.0,Poor,Stay away,20,-4.4,-4.2,-1.2,47.9,0,,nan,nan,nan
+ADIB,Abu Dhabi Islamic Bank- Egypt,46.25,1,10,4,11,3,2,4,35,-1.0,32.0,Poor,Stay away,35,-1.2,-2.8,-0.7,47.2,0,,nan,nan,nan
+MKIT,Misr Kuwait Investment & Trading Co.,0.79,6,8,3,9,2,4,2,34,0.0,32.0,Poor,Stay away,22,0.0,-6.0,-8.5,33.3,0,,nan,nan,nan
+AIFI,Atlas for Land Reclamation and Agricultural Processing SAE,2.7,15,3,3,9,5,3,5,43,-12.0,31.0,Poor,Stay away,56,2.3,1.9,3.8,61.4,0,,nan,nan,nan
+EMFD,Emaar Misr for Development,12.0,3,7,2,10,3,4,2,31,0.0,31.0,Poor,Stay away,37,-2.7,-6.2,-2.9,40.3,0,,nan,nan,nan
+HBCO,Heibco for commercial investments & real estate development,8.79,2,7,6,11,5,0,2,33,0.0,31.0,Poor,Stay away,33,-5.1,3.0,-3.6,45.9,0,,nan,nan,nan
+TRTO,TransOceans Tours,0.059,4,3,7,9,5,2,3,33,2.0,31.0,Poor,Stay away,48,-1.7,-1.7,-1.5,39.7,0,,nan,nan,nan
+TANM,Tanmiya for Real Estate Investment,5.6,12,5,6,4,2,4,4,37,-10.0,30.0,Poor,Stay away,30,-5.1,8.5,-0.8,48.7,1,,nan,nan,nan
+EGREF,Egyptians Real Estate Fund Certificates,20.08,4,10,5,0,9,4,2,34,-6.0,29.0,Poor,Stay away,33,-5.5,-7.3,-5.4,40.9,0,,nan,nan,nan
+GPIM,GPI For Urban Growth,1.56,2,3,5,9,2,2,3,26,0.0,29.0,Poor,Stay away,41,-4.3,-7.7,-3.6,42.2,0,,nan,nan,nan
+ICFC,International Company For Fertilizers & Chemicals,26.81,8,4,2,13,3,4,5,39,-10.0,29.0,Poor,Stay away,49,-8.5,-2.3,-2.7,48.2,0,,nan,nan,nan
+MOSC,Misr Oils & Soap,275.85,10,7,8,4,3,2,2,36,-10.0,29.0,Poor,Stay away,35,-1.5,-1.6,-0.4,49.7,0,,nan,nan,nan
+PACH,Paint & Chemicals Industries (Pachin),39.8,5,4,10,6,3,3,3,34,-10.0,29.0,Poor,🔥 COILED: Stay away,23,0.0,0.0,-1.9,48.1,0,,nan,nan,nan
+SMPP,Modern Shorouk Printing & Packaging,72.0,5,4,10,6,3,3,3,34,-10.0,29.0,Poor,🔥 COILED: Stay away,23,0.0,0.0,-0.5,48.1,0,,nan,nan,nan
+TORA,Torah Cement,6.77,5,4,10,6,3,3,3,34,-10.0,29.0,Poor,🔥 COILED: Stay away,26,0.0,0.0,-10.6,48.1,0,,nan,nan,nan
+EAST,Eastern Company,33.11,8,3,6,5,5,5,3,35,-10.0,28.0,Poor,Stay away,20,-2.1,-2.0,-1.3,47.7,0,,nan,nan,nan
+ELEC,Electro Cable Egypt,1.52,3,13,3,2,3,2,2,28,-8.0,28.0,Poor,Stay away,18,-1.3,-4.4,-2.0,43.2,1,,nan,nan,nan
+FAITA,Faisal Islamic Bank of Egypt - In US Dollars,1.02,18,8,2,4,5,2,4,43,-15.0,28.0,Poor,Stay away,58,0.0,1.5,0.8,62.7,0,,nan,nan,nan
+NCGC,Nile Cotton Ginning,6.55,4,4,10,4,3,3,3,31,-8.0,28.0,Poor,🔥 COILED: Stay away,23,0.0,0.0,-9.5,48.1,0,,nan,nan,nan
+AFDI,El Ahli Investment and Development,46.69,10,5,3,4,9,4,5,40,-11.0,27.0,Poor,Stay away,34,-6.9,-7.7,-1.7,47.5,0,,nan,nan,nan
+ALEX,Alexandria Cement,5.96,5,4,10,4,3,3,3,32,-10.0,27.0,Poor,🔥 COILED: Stay away,24,0.0,0.0,-3.8,48.1,0,,nan,nan,nan
+EOSB,El Orouba Securities Brokerage,1.61,11,6,7,4,5,0,3,36,-12.0,27.0,Poor,Stay away,37,0.0,0.0,0.0,69.0,0,,nan,nan,nan
+GPPL,Golden Pyramids Plaza,1.4,8,2,8,12,5,2,3,40,-16.0,27.0,Poor,Stay away,48,0.0,0.0,0.0,84.9,0,,nan,nan,nan
+HDBK,Housing & Development Bank,93.11,1,6,6,8,4,2,2,29,0.0,27.0,Poor,Stay away,30,-6.2,-9.6,-5.8,35.9,0,,nan,nan,nan
+NBKE,National Bank Of Kuwait- Egypt- NBK,13.0,5,4,10,4,3,3,3,32,-10.0,27.0,Poor,🔥 COILED: Stay away,23,0.0,0.0,-2.3,48.1,0,,nan,nan,nan
+PRDC,Pioneers Properties For Urban Development - (PRE Group),6.18,2,9,7,6,4,2,2,32,-6.0,27.0,Poor,Stay away,26,-3.9,-4.6,-2.9,43.1,0,,nan,nan,nan
+SEIGA,Saudi Egyptian Investment & Finance $,0.95,3,3,9,6,3,7,3,34,-10.0,27.0,Poor,Stay away,21,0.0,0.0,-89.3,33.3,0,,nan,nan,nan
+SDTI,Sharm Dreams Co. for Tourism Investment,84.47,10,4,3,6,5,4,4,36,-10.0,26.0,Poor,Stay away,44,-4.0,-10.3,-2.6,45.5,0,,nan,nan,nan
+EFIH,E-finance For Digital and Financial Investments,23.85,9,10,5,2,9,1,2,38,-11.0,25.0,Poor,Stay away,57,-1.0,-0.6,-0.4,48.9,1,,nan,nan,nan
+EGSA,Egyptian Satellites (NileSat),8.92,8,4,8,3,5,4,3,35,-10.0,25.0,Poor,Stay away,39,0.0,0.0,-0.2,43.5,0,,nan,nan,nan
+EPPK,El Ahram Co. For Printing And Packing,9.78,5,3,10,6,3,2,3,32,-10.0,25.0,Poor,Stay away,26,0.0,0.0,-0.0,26.1,0,,nan,nan,nan
+NDRL,National Drilling,4.69,4,4,9,6,3,1,3,30,-10.0,25.0,Poor,🔥 COILED: Stay away,22,0.0,0.0,0.0,50.0,0,,nan,nan,nan
+PIOH,Pioneers Holding,5.91,2,4,10,6,3,2,3,30,-10.0,25.0,Poor,🔥 COILED: Stay away,30,0.0,0.0,0.0,50.0,0,,nan,nan,nan
+SIMO,Paper Middle East (Simo),9.21,2,4,10,6,3,2,3,30,-10.0,25.0,Poor,🔥 COILED: Stay away,30,0.0,0.0,0.0,50.0,0,,nan,nan,nan
+SRWA,Sarwa Capital Holding,3.75,2,4,10,6,3,2,3,30,-10.0,25.0,Poor,🔥 COILED: Stay away,30,0.0,0.0,0.0,50.0,0,,nan,nan,nan
+CFGH,Concrete Fashion Group For Commercial& Industrial Investment,0.102,2,2,7,8,2,1,2,24,0.0,24.0,Broken,Avoid/exit,18,-4.7,-4.7,-3.3,19.7,0,,nan,nan,nan
+CIEB,Credit Agricole Egypt,22.77,1,4,1,10,3,1,3,23,0.0,23.0,Broken,Avoid/exit,21,-3.2,-4.8,-1.8,43.4,0,,nan,nan,nan
+SUGR,Delta Sugar,51.25,7,4,2,9,1,1,3,27,-4.0,23.0,Broken,Avoid/exit,40,-7.4,0.9,-1.9,46.2,0,,nan,nan,nan
+CILB,City Lab,0.078,6,7,3,5,2,1,3,27,-8.0,22.0,Broken,Avoid/exit,27,-3.7,1.3,-0.6,48.1,0,,nan,nan,nan
+PHGC,Premium HealthCare Group,0.078,6,6,4,5,2,1,3,27,-8.0,22.0,Broken,Avoid/exit,24,-3.7,1.3,-0.6,48.1,0,,nan,nan,nan
+CCAP,QALA For Financial Investments,5.55,8,9,4,3,2,2,2,30,-10.0,21.0,Broken,Avoid/exit,40,4.5,-1.9,-2.1,44.4,0,,nan,nan,nan
+ISMA,Ismailia Misr Poultry,18.52,0,3,6,8,0,2,2,21,0.0,21.0,Broken,Avoid/exit,24,-8.3,-10.2,-7.3,39.2,0,,nan,nan,nan
+MBSC,Misr Beni Suef Cement,312.73,3,10,5,0,4,2,2,26,-6.0,21.0,Broken,Avoid/exit,40,-2.4,-6.9,-3.4,42.3,1,,nan,nan,nan
+SAIB,Societe Arabe Internationale De Banque S.A.E,2.53,8,7,6,4,2,0,3,30,-8.0,21.0,Broken,Avoid/exit,44,0.0,0.0,0.0,50.0,0,,nan,nan,nan
+AIH,Arabia Investments Holding,0.761,2,4,8,4,5,2,2,27,-10.0,20.0,Broken,Avoid/exit,49,-4.8,-5.3,-3.9,40.0,0,,nan,nan,nan
+AIND,Arabia Investments Holding,0.761,2,4,8,4,5,2,2,27,-10.0,20.0,Broken,Avoid/exit,46,-4.8,-5.3,-3.9,40.0,0,,nan,nan,nan
+NCCW,Nasr Company for Civil Works,5.27,4,4,7,4,2,2,2,25,-8.0,20.0,Broken,Avoid/exit,20,-5.0,1.3,-2.5,45.0,0,,nan,nan,nan
+OCPH,October Pharma,176.92,2,7,5,3,2,2,2,23,-6.0,20.0,Broken,Avoid/exit,11,-6.0,-6.1,-4.4,40.7,0,,nan,nan,nan
+ASPI,Aspire Capital Holding For Financial Investments,0.302,2,5,7,9,2,2,2,29,-8.0,19.0,Broken,Avoid/exit,15,-3.5,-8.5,-3.9,40.9,0,,nan,nan,nan
+NAHO,Naeem Holding,0.121,3,8,8,1,4,1,2,27,-8.0,19.0,Broken,Avoid/exit,33,-0.8,-2.4,-1.9,32.5,0,,nan,nan,nan
+PRCL,Ceramic & Porcelain,17.29,1,3,4,7,2,0,2,19,0.0,19.0,Broken,Avoid/exit,12,-5.9,-8.4,-6.1,39.0,0,,nan,nan,nan
+RAYA,Raya Holding For Financial Investments,5.66,0,8,0,8,2,4,2,24,-3.0,19.0,Broken,Avoid/exit,26,-12.2,-14.2,-6.7,40.6,0,,nan,nan,nan
+ACAP,A Capital Holding,6.45,1,10,1,4,3,0,2,21,-6.0,18.0,Broken,Avoid/exit,7,-6.4,-8.8,-4.3,41.6,0,,nan,nan,nan
+ANFI,Alexandria National Company for Financial Investment,10.97,1,7,6,3,5,2,2,26,-8.0,18.0,Broken,Avoid/exit,29,-7.2,-9.3,-7.7,38.4,0,,nan,nan,nan
+CIRA,Cairo for Investment and Real Estate Development SAE,35.96,3,6,7,3,3,2,2,26,-8.0,18.0,Broken,Avoid/exit,33,-5.5,-6.7,-4.1,37.6,0,,nan,nan,nan
+CIRF,Cairo For Investment And Real Estate Development,35.96,3,6,7,3,3,2,2,26,-8.0,18.0,Broken,Avoid/exit,33,-5.5,-6.7,-4.1,37.6,0,,nan,nan,nan
+EBSC,Osool ESB Securities Brokerage,1.56,8,3,3,4,1,4,5,28,-10.0,18.0,Broken,Avoid/exit,30,-10.3,2.0,-1.8,47.5,0,,nan,nan,nan
+FCMD,Future Care for Medical Industries - FCMI,8.27,2,2,2,11,5,4,2,28,-10.0,18.0,Broken,Avoid/exit,44,-8.1,-15.2,-6.6,37.3,0,,nan,nan,nan
+TYCN,Tycoon Holding Company For Financial Investments,10.97,1,7,6,3,5,2,2,26,-8.0,18.0,Broken,Avoid/exit,19,-7.2,-9.3,-7.7,38.4,0,,nan,nan,nan
+ABUK,Abou Kir Fertilizers,68.9,4,13,3,0,3,2,2,27,-8.0,17.0,Broken,Avoid/exit,23,0.2,-0.2,-2.9,38.5,1,,nan,nan,nan
+EDFM,East Delta Flour Mills,349.48,5,5,6,0,4,3,2,25,-8.0,17.0,Broken,Avoid/exit,28,0.0,-1.5,-1.4,34.8,0,,nan,nan,nan
+PRMH,Prime Holding,1.98,1,11,5,0,5,0,2,24,-8.0,17.0,Broken,Avoid/exit,31,-1.0,-2.0,-1.3,46.1,1,,nan,nan,nan
+SWDY,ELSWEDY ELECTRIC,111.0,3,7,2,6,5,2,2,27,-8.0,17.0,Broken,Avoid/exit,29,-2.6,-4.3,-2.3,42.8,0,,nan,nan,nan
+APSW,ARAB POLVARA SPINNING & WEAVING CO.,7.33,7,3,9,1,2,1,3,26,-10.0,16.0,Broken,Avoid/exit,13,-0.8,-1.1,-1.2,38.6,0,,nan,nan,nan
+DEIN,Delta Insurance,10.35,7,3,5,3,2,0,3,23,-10.0,16.0,Broken,Avoid/exit,17,0.0,0.0,-0.0,15.0,0,,nan,nan,nan
+SEIG,Saudi Egyptian Investment & Finance,202.9,2,5,5,3,7,0,2,24,-8.0,16.0,Broken,Avoid/exit,22,-6.9,-6.8,-5.1,39.4,0,,nan,nan,nan
+SKPC,Sidi Kerir Petrochemicals - SIDPEC,14.42,1,5,8,3,2,1,3,23,-10.0,16.0,Broken,🔥 COILED: Avoid/exit,8,-0.6,-2.4,-1.8,42.0,0,,nan,nan,nan
+CSAG,Canal Shipping Agencies,33.47,0,2,2,8,3,2,2,19,-4.0,15.0,Broken,Avoid/exit,29,-10.7,-6.2,-6.1,38.7,0,,nan,nan,nan
+EKHOA,Egyptian Kuwaiti Holding-EGP,23.7,1,7,2,6,4,0,3,23,-8.0,15.0,Broken,Avoid/exit,9,-3.2,-4.6,-3.0,38.4,0,,nan,nan,nan
+HRHO,EFG Holding,24.88,4,6,1,5,9,4,3,32,-18.0,15.0,Broken,Avoid/exit,27,-5.8,-6.8,-3.0,44.3,0,,nan,nan,nan
+ORWE,Oriental Weavers,22.8,1,11,3,2,3,0,2,22,-8.0,15.0,Broken,Avoid/exit,18,-2.9,-4.7,-3.3,35.7,0,,nan,nan,nan
+ROTO,Rowad Tourism (Al Rowad),29.06,0,2,6,7,0,2,2,19,-4.0,15.0,Broken,Avoid/exit,13,-8.1,-8.2,-6.5,37.0,0,,nan,nan,nan
+VLMRA,Valmore Holding-EGP,23.7,1,7,2,6,4,0,3,23,-8.0,15.0,Broken,Avoid/exit,9,-3.2,-4.6,-3.0,38.4,0,,nan,nan,nan
+IFAP,International Agricultural Products,15.48,5,7,5,3,0,2,2,24,-10.0,14.0,Broken,Avoid/exit,5,-3.6,-2.1,-3.7,37.8,0,,nan,nan,nan
+MBEG,M.B Engineering,5.62,11,3,2,4,3,0,5,28,-14.0,14.0,Broken,Avoid/exit,48,-10.1,5.0,-1.4,49.4,0,,nan,nan,nan
+UTOP,UTOPIA,78.52,3,4,8,1,3,3,2,24,-10.0,14.0,Broken,Avoid/exit,12,-1.1,-2.6,-3.1,38.9,0,,nan,nan,nan
+WKOL,Wadi Kom Ombo Land Reclamation,156.05,3,6,6,3,2,2,2,24,-10.0,14.0,Broken,Avoid/exit,10,-5.9,-8.2,-5.5,33.4,0,,nan,nan,nan
+ADRI,Arab Development & Real Estate Investment,10.19,3,3,2,8,0,7,2,25,-8.0,13.0,Broken,Avoid/exit,42,-3.8,-2.0,-9.4,34.4,0,,nan,nan,nan
+CRST,Creast Mark For Contracting And Real Estate Development,0.944,6,7,3,1,2,2,2,23,-10.0,13.0,Broken,Avoid/exit,16,-1.7,-9.2,-24.6,29.4,0,,nan,nan,nan
+ELWA,El Wadi For International and Investment Development,0.97,3,10,3,0,3,2,2,23,-8.0,13.0,Broken,Avoid/exit,10,-4.9,-10.2,-9.2,27.3,0,,nan,nan,nan
+MCQE,Misr Cement (Qena),163.57,2,6,6,3,2,2,2,23,-8.0,13.0,Broken,Avoid/exit,16,-6.0,-9.0,-4.8,38.3,0,,nan,nan,nan
+ODIN,ODIN Investments,1.95,1,6,6,3,3,2,2,23,-8.0,13.0,Broken,Avoid/exit,13,-5.8,-6.2,-3.9,39.9,0,,nan,nan,nan
+UPMS,Union Pharmacist Company For Medical Services and Investment,9.0,3,7,4,3,4,2,2,25,-8.0,13.0,Broken,Avoid/exit,28,-0.6,-0.6,-1.9,30.6,1,,nan,nan,nan
+ALUM,Arab Aluminum,18.19,0,4,6,3,2,2,2,19,-10.0,12.0,Broken,Avoid/exit,17,-6.8,-9.1,-4.9,40.1,0,,nan,nan,nan
+ELKA,El Kahera Housing,1.32,1,6,6,3,2,2,2,22,-8.0,12.0,Broken,Avoid/exit,16,-7.0,-9.0,-6.0,36.8,0,,nan,nan,nan
+GGCC,Giza General Contracting,0.487,1,8,8,0,3,0,2,22,-8.0,12.0,Broken,Avoid/exit,13,-2.6,-4.9,-4.9,36.4,0,,nan,nan,nan
+MOED,The Egyptian Modern Education Systems,0.447,0,2,2,8,0,2,2,16,-4.0,12.0,Broken,Avoid/exit,18,-9.7,-12.7,-7.7,35.7,0,,nan,nan,nan
+MILS,North Cairo Mills,123.73,1,4,8,3,2,2,2,22,-10.0,12.0,Broken,Avoid/exit,14,-7.5,-7.0,-5.7,38.8,0,,nan,nan,nan
+NAPR,National Printing,41.59,4,6,2,6,4,0,2,24,-10.0,12.0,Broken,Avoid/exit,40,-3.3,-7.6,-4.8,33.9,0,,nan,nan,nan
+RACC,Raya Customer Experience,7.68,2,8,1,6,3,4,3,27,-13.0,12.0,Broken,Avoid/exit,18,-5.4,-8.2,-3.5,41.1,0,,nan,nan,nan
+ADPC,The Arab Dairy Products Co. Arab Dairy - Panda,2.77,1,6,6,0,4,2,2,21,-8.0,11.0,Broken,Avoid/exit,11,-4.5,-7.4,-4.0,37.6,0,,nan,nan,nan
+GMCI,GMC GROUP FOR INDUSTRIAL COMMERCIAL & FINANCIAL INVESTMENTS,1.49,2,7,3,0,7,0,2,21,-10.0,11.0,Broken,Avoid/exit,14,0.0,-2.6,-2.4,37.9,0,,nan,nan,nan
+ICLE,International Company For Leasing (IncoLEASE),15.76,7,3,5,3,2,0,3,23,-8.0,11.0,Broken,Avoid/exit,23,0.0,0.0,-0.0,0.0,0,,nan,nan,nan
+MENA,Mena Touristic & Real Estate Investment,5.92,2,8,2,3,4,0,2,21,-8.0,11.0,Broken,Avoid/exit,23,-5.7,-11.0,-5.7,39.5,0,,nan,nan,nan
+RMDA,Tenth Of Ramadan Pharmaceutical Industries&Diagnostic-Rameda,4.8,0,7,3,3,2,2,2,19,-8.0,11.0,Broken,Avoid/exit,18,-5.5,-5.9,-4.6,35.4,0,,nan,nan,nan
+SCTS,Sues Canal Company For Technology Settling,477.22,2,4,2,4,2,0,4,18,-10.0,11.0,Broken,Avoid/exit,24,-5.8,-8.8,-2.8,44.1,0,,nan,nan,nan
+WCDF,Middle & West Delta Flour Mills,484.99,1,6,8,3,2,1,2,23,-10.0,11.0,Broken,Avoid/exit,13,-2.0,-2.7,-2.6,35.6,0,,nan,nan,nan
+EALR,El Arabia for Land Reclamation,274.13,1,5,9,3,0,2,2,22,-12.0,10.0,Broken,Avoid/exit,12,-6.4,-4.8,-4.7,39.6,0,,nan,nan,nan
+EEII,El Arabia Engineering Industries,1.9,3,3,6,3,3,0,2,20,-10.0,10.0,Broken,Avoid/exit,18,-7.3,-6.9,-4.1,41.2,0,,nan,nan,nan
+IRON,Egyptian Iron & Steel,23.2,0,6,3,3,2,2,2,18,-8.0,10.0,Broken,Avoid/exit,7,-4.3,-9.2,-4.3,39.0,0,,nan,nan,nan
+OCDI,Six of October Development & Investment (SODIC),22.6,0,2,4,8,0,2,2,18,-8.0,10.0,Broken,Avoid/exit,16,-9.6,-12.4,-6.8,35.9,0,,nan,nan,nan
+AXPH,Alexandria Pharmaceuticals,1223.9,3,3,5,0,2,4,2,19,-10.0,9.0,Broken,Avoid/exit,25,-4.8,-6.5,-5.4,27.5,0,,nan,nan,nan
+ATQA,Misr National Steel - Ataqa,8.95,0,6,2,3,2,2,2,17,-8.0,9.0,Broken,Avoid/exit,17,-7.5,-11.7,-6.6,34.0,0,,nan,nan,nan
+CAED,Cairo Educational Services,90.3,1,4,7,0,3,2,2,19,-10.0,9.0,Broken,Avoid/exit,22,-6.9,-9.7,-6.6,39.4,0,,nan,nan,nan
+FERC,FERCHEM MISR CO. FOR FERTILLIZERS & CHEMICALS,58.15,1,6,1,3,4,2,2,19,-8.0,9.0,Broken,Avoid/exit,12,-8.6,-11.9,-6.6,36.0,0,,nan,nan,nan
+FNAR,Al Fanar Contracting Construction Trade Import And Export Co,8.7,0,6,6,1,2,2,2,19,-10.0,9.0,Broken,Avoid/exit,12,-6.6,-10.0,-7.2,32.0,0,,nan,nan,nan
+SCEM,Sinai Cement,84.0,3,2,2,3,5,2,2,19,-10.0,9.0,Broken,Avoid/exit,36,-9.7,-13.4,-8.3,32.9,0,,nan,nan,nan
+SMFR,Samad Misr -EGYFERT,202.75,3,4,3,4,3,4,2,23,-14.0,9.0,Broken,Avoid/exit,18,-8.7,-6.3,-5.8,40.8,0,,nan,nan,nan
+AFMC,Alexandria Flour Mills,118.07,2,2,7,3,0,2,2,18,-10.0,8.0,Broken,Avoid/exit,26,-7.6,-10.8,-7.9,37.9,0,,nan,nan,nan
+CEFM,Middle Egypt Flour Mills,112.68,1,5,4,0,2,2,2,16,-8.0,8.0,Broken,Avoid/exit,23,-5.4,-6.2,-4.9,37.3,0,,nan,nan,nan
+CICH,CI Capital Holding For Financial Investments,9.75,2,6,8,4,2,2,2,26,-18.0,8.0,Broken,Avoid/exit,21,-2.4,-3.9,-2.9,38.9,0,,nan,nan,nan
+GTWL,Golden Textiles & Clothes Wool,42.3,1,10,0,3,2,0,2,18,-8.0,8.0,Broken,Avoid/exit,13,-13.7,-64.8,-44.2,25.4,0,,nan,nan,nan
+KABO,El Nasr Clothes & Textiles (Kabo),6.9,1,4,3,1,2,4,3,18,-10.0,8.0,Broken,Avoid/exit,20,-5.6,-9.7,-5.2,39.8,0,,nan,nan,nan
+KRDI,Al Khair River For Development Agricultural Investment&Envir,0.316,0,2,6,6,2,0,2,18,-10.0,8.0,Broken,Avoid/exit,11,-4.8,-7.1,-5.2,33.8,0,,nan,nan,nan
+UEGC,Elsaeed Contracting& Real Estate Investment Company SCCD,1.32,0,3,9,0,2,2,2,18,-10.0,8.0,Broken,Avoid/exit,18,-5.0,-9.0,-5.6,36.1,0,,nan,nan,nan
+AMES,Alexandria New Medical Center,32.16,1,3,7,0,2,2,2,17,-10.0,7.0,Broken,Avoid/exit,17,-5.9,-11.6,-9.8,36.8,0,,nan,nan,nan
+CPCI,Cairo Pharmaceuticals,471.66,3,7,1,2,2,0,2,17,-10.0,7.0,Broken,Avoid/exit,27,-11.2,-12.8,-9.4,32.4,0,,nan,nan,nan
+DSCW,Dice Sport & Casual Wear,1.34,0,7,6,0,2,0,2,17,-10.0,7.0,Broken,Avoid/exit,8,-3.6,-7.6,-5.4,32.5,0,,nan,nan,nan
+EFIC,Egyptian Financial & Industrial,140.57,0,2,6,3,2,2,2,17,-10.0,7.0,Broken,Avoid/exit,10,-7.6,-10.7,-7.0,33.2,0,,nan,nan,nan
+EGTS,Egyptian for Tourism Resorts,11.46,1,6,2,0,4,2,2,17,-8.0,7.0,Broken,Avoid/exit,19,-7.8,-12.0,-7.1,36.9,0,,nan,nan,nan
+GOUR,Gourmet Egypt.Com Foods,12.79,1,7,5,0,4,0,2,19,-10.0,7.0,Broken,Avoid/exit,17,-8.4,-6.6,-5.3,39.0,0,,nan,nan,nan
+KASABF,Certificates Of Odin Egyptian Equity Investment Fund-KASAB,6.07,4,2,5,0,2,2,2,17,-10.0,7.0,Broken,Avoid/exit,32,-9.1,-9.9,-8.2,34.5,0,,nan,nan,nan
+AIDC,Arabia for Investment and Development,0.493,3,4,2,4,0,0,3,16,-10.0,6.0,Broken,Avoid/exit,24,-3.3,-9.0,-4.3,42.3,0,,nan,nan,nan
+AMOC,Alexandria Mineral Oils Company,10.5,3,4,3,0,2,2,2,16,-10.0,6.0,Broken,Avoid/exit,28,-7.0,-10.9,-9.3,23.6,0,,nan,nan,nan
+BIOC,Glaxo Smith Kline,312.5,3,3,5,0,5,0,2,18,-12.0,6.0,Broken,Avoid/exit,40,-7.5,-14.9,-9.4,40.2,0,,nan,nan,nan
+CANA,Suez Canal Bank S.A.E,30.88,3,7,6,5,4,2,2,29,-21.0,6.0,Broken,Avoid/exit,11,-5.6,-8.6,-7.1,31.3,0,,nan,nan,nan
+DGTZ,Digitize for Investment And Technology,1.78,1,4,1,0,4,2,2,14,-8.0,6.0,Broken,Avoid/exit,22,0.0,-8.2,-5.6,37.6,0,,nan,nan,nan
+EGBE,Egyptian Gulf Bank,0.483,3,2,7,5,0,1,2,20,-14.0,6.0,Broken,Avoid/exit,39,-3.0,-2.0,-2.3,39.4,0,,nan,nan,nan
+EPCO,Egypt for Poultry,8.09,1,4,6,4,2,2,2,21,-20.0,6.0,Broken,🔥 COILED: Avoid/exit,16,-7.3,-3.6,-3.6,41.7,0,,nan,nan,nan
+ENGC,Engineering Industries (ICON),32.86,0,3,4,3,5,4,2,21,-13.0,6.0,Broken,Avoid/exit,14,-11.0,-13.0,-8.4,32.9,0,,nan,nan,nan
+GSSC,General Silos & Storage,220.91,0,4,5,3,2,0,2,16,-10.0,6.0,Broken,Avoid/exit,7,-4.5,-4.8,-4.8,31.4,0,,nan,nan,nan
+IEEC,Industrial & Engineering Projects,0.636,2,4,6,4,2,2,2,22,-16.0,6.0,Broken,Avoid/exit,29,-4.5,-13.1,-5.7,41.5,0,,nan,nan,nan
+ISMQ,Iron And Steel for Mines and Quarries,6.25,0,4,3,3,2,2,2,16,-10.0,6.0,Broken,Avoid/exit,18,-7.1,-7.8,-6.6,34.3,0,,nan,nan,nan
+MFPC,Misr Fretilizers Production Company - Mopco,35.17,0,8,2,3,4,0,2,19,-11.0,6.0,Broken,Avoid/exit,13,-5.1,-8.8,-5.7,36.3,0,,nan,nan,nan
+OFH,O B Financial Holding,0.65,0,6,3,4,2,2,2,19,-11.0,6.0,Broken,Avoid/exit,15,-11.1,-11.8,-8.3,34.1,0,,nan,nan,nan
+ARCC,Arabian Cement Company,59.24,1,6,2,0,4,2,2,17,-10.0,5.0,Broken,Avoid/exit,25,-6.5,-11.7,-7.3,30.6,0,,nan,nan,nan
+BIGP,Barbary Investment Group ( BIG),0.199,2,4,8,0,0,1,2,17,-12.0,5.0,Broken,Avoid/exit,16,-2.9,-4.3,-3.3,40.0,0,,nan,nan,nan
+COSG,Cairo Oils & Soap,1.26,0,2,4,3,2,2,2,15,-10.0,5.0,Broken,Avoid/exit,17,-6.0,-6.7,-4.3,39.2,0,,nan,nan,nan
+KORA,KORRA,1.66,3,3,5,0,0,2,2,15,-10.0,5.0,Broken,Avoid/exit,13,-6.7,-7.3,-9.0,33.7,0,,nan,nan,nan
+MFSC,Misr Duty Free Shops,32.03,0,3,6,0,2,2,2,15,-10.0,5.0,Broken,Avoid/exit,8,-5.2,-7.6,-5.4,35.1,0,,nan,nan,nan
+NINH,Nozha International Hospital,13.14,1,3,4,1,2,2,2,15,-10.0,5.0,Broken,Avoid/exit,10,-7.3,-11.6,-8.4,30.4,0,,nan,nan,nan
+TALM,Taaleem Management Services,19.01,2,2,4,5,0,0,2,15,-10.0,5.0,Broken,Avoid/exit,30,-5.0,-5.0,-4.1,35.3,0,,nan,nan,nan
+TAQA,Taqa Arabia,13.04,3,6,5,3,2,2,2,23,-18.0,5.0,Broken,Avoid/exit,29,-1.5,-2.8,-2.8,39.3,1,,nan,nan,nan
+ADCI,Arab Pharmaceuticals,210.49,1,5,3,1,2,4,2,18,-14.0,4.0,Broken,Avoid/exit,19,-4.8,-10.9,-8.7,23.8,0,,nan,nan,nan
+FTNS,Fitness Prime,0.82,1,4,2,0,2,0,2,11,-10.0,4.0,Broken,Avoid/exit,7,-4.7,-8.6,-8.4,24.4,0,,nan,nan,nan
+INEG,Integrated Engineering Group S.A.E,0.319,3,5,2,0,0,2,2,14,-10.0,4.0,Broken,Avoid/exit,14,-4.2,-7.8,-11.4,31.3,0,,nan,nan,nan
+KWIN,El Kahera El Watania Investment,61.28,1,3,9,3,0,0,2,18,-14.0,4.0,Broken,Avoid/exit,19,-7.2,-8.6,-6.7,38.3,0,,nan,nan,nan
+MTIE,MM Group For Industry And International Trade,6.35,2,3,3,4,0,0,2,14,-10.0,4.0,Broken,Avoid/exit,13,-7.2,-4.2,-4.8,39.3,0,,nan,nan,nan
+UEFM,Upper Egypt Flour Mills,445.26,0,2,4,4,2,4,2,18,-10.0,4.0,Broken,Avoid/exit,15,-3.6,-5.9,-5.0,31.0,0,,nan,nan,nan
+VALU,U Consumer Finance,8.45,1,4,3,0,4,0,2,14,-10.0,4.0,Broken,Avoid/exit,14,-1.9,-4.4,-4.9,34.7,0,,nan,nan,nan
+AREH,Egyptian Real Estate Group,1.01,1,4,1,0,2,4,3,15,-10.0,3.0,Broken,Avoid/exit,18,-4.7,-12.9,-5.3,39.8,0,,nan,nan,nan
+ATLC,Al Tawfeek Leasing Company-A.T.LEASE,4.78,1,2,2,0,2,4,2,13,-10.0,3.0,Broken,Avoid/exit,21,-8.3,-8.4,-6.6,39.8,0,,nan,nan,nan
+EGAS,Natural Gas & Mining Project (Egypt Gas),45.36,0,2,2,3,2,2,2,13,-10.0,3.0,Broken,Avoid/exit,22,-6.5,-7.5,-5.6,32.3,0,,nan,nan,nan
+GRCA,Grand Investment Capital,28.78,1,2,4,0,2,2,2,13,-10.0,3.0,Broken,Avoid/exit,22,-7.8,-10.0,-7.6,37.7,0,,nan,nan,nan
+OBRI,El Obour Real Estate Investment,20.48,0,2,3,4,0,2,2,13,-10.0,3.0,Broken,Avoid/exit,12,-6.2,-10.8,-7.6,37.6,0,,nan,nan,nan
+OIH,Orascom Investment Holding SAE,1.44,0,3,6,2,0,0,2,13,-10.0,3.0,Broken,Avoid/exit,19,-8.3,-8.3,-7.5,32.7,0,,nan,nan,nan
+UBEE,The United Bank,14.0,1,4,0,1,3,2,2,13,-10.0,3.0,Broken,Avoid/exit,22,-8.3,-12.5,-6.9,34.8,0,,nan,nan,nan
+DAPH,Development & Engineering Consultants,73.68,0,3,3,0,2,2,2,12,-10.0,2.0,Broken,Avoid/exit,10,-12.2,-18.0,-10.8,31.3,0,,nan,nan,nan
+FIRE,First Investment Company And Real Estate Development,3.94,0,2,3,1,0,4,2,12,-10.0,2.0,Broken,Avoid/exit,34,-4.8,-6.6,-8.5,32.6,0,,nan,nan,nan
+HELI,Heliopolis Housing,6.0,0,3,5,3,2,2,2,17,-13.0,2.0,Broken,Avoid/exit,21,-6.2,-7.4,-5.6,36.9,0,,nan,nan,nan
+MICH,Misr Chemical Industries,41.17,2,2,1,0,3,2,2,12,-10.0,2.0,Broken,Avoid/exit,28,-6.4,-10.4,-5.2,39.2,0,,nan,nan,nan
+MOIN,Mohandes Insurance,25.31,0,6,2,0,0,2,2,12,-10.0,2.0,Broken,Avoid/exit,18,-9.7,-16.8,-11.9,29.5,0,,nan,nan,nan
+MPRC,Egyptian Media Production City,29.07,0,6,0,3,2,2,2,15,-11.0,2.0,Broken,Avoid/exit,10,-23.6,-25.5,-16.5,28.8,0,,nan,nan,nan
+MPCI,Memphis Pharmaceuticals,281.73,2,2,6,0,0,4,2,16,-14.0,2.0,Broken,Avoid/exit,25,-11.2,-10.7,-9.4,33.3,0,,nan,nan,nan
+OLFI,Obour Land For Food Industries,18.9,2,2,3,0,2,1,2,12,-10.0,2.0,Broken,Avoid/exit,6,-3.0,-5.5,-3.8,31.7,0,,nan,nan,nan
+ORMT,Orascom Investment Holding,1.44,0,3,5,2,0,0,2,12,-10.0,2.0,Broken,Avoid/exit,18,-8.3,-8.3,-7.5,32.7,0,,nan,nan,nan
+PHDC,Palm Hills Development Company,10.86,0,7,6,0,2,0,2,17,-13.0,2.0,Broken,Avoid/exit,13,-2.9,-2.5,-3.4,39.4,0,,nan,nan,nan
+RKAZ,REKAZ Financial Holding,3.3,0,8,0,0,0,0,2,10,-8.0,2.0,Broken,Avoid/exit,9,-12.5,-18.7,-13.2,31.4,0,,nan,nan,nan
+RUBX,Rubex International for Plastic and Acrylic Manufacturing,8.81,0,2,0,4,0,0,2,8,-11.0,2.0,Broken,Avoid/exit,7,-28.7,-31.9,-29.5,29.5,0,,nan,nan,nan
+SCFM,South Cairo & Giza Mills & Bakeries,177.81,1,2,1,0,2,4,2,12,-10.0,2.0,Broken,Avoid/exit,10,-8.3,-15.8,-9.8,27.5,0,,nan,nan,nan
+ALCN,Alexandria Containers and goods,29.22,1,3,1,4,2,0,2,13,-10.0,1.0,Broken,Avoid/exit,24,-4.4,-7.4,-4.6,37.3,0,,nan,nan,nan
+CLHO,Cleopatra Hospital Company,12.2,1,2,1,1,2,2,2,11,-10.0,1.0,Broken,Avoid/exit,7,-6.2,-14.6,-8.1,28.5,0,,nan,nan,nan
+DTPP,Delta For Printing & Packaging,49.71,3,1,5,0,2,2,2,15,-14.0,1.0,Broken,Avoid/exit,12,-7.9,-13.9,-11.9,29.1,0,,nan,nan,nan
+ECAP,El Ezz Porcelain (Gemma),26.08,1,2,2,0,2,2,2,11,-10.0,1.0,Broken,Avoid/exit,5,-3.7,-6.6,-4.3,36.7,0,,nan,nan,nan
+PHAR,Egyptian International Pharmaceuticals (EIPICO),93.16,0,2,7,0,2,2,2,15,-14.0,1.0,Broken,Avoid/exit,15,-6.1,-7.9,-5.8,34.7,0,,nan,nan,nan
+SPMD,Speed Medical,0.3,0,3,8,0,0,2,2,15,-14.0,1.0,Broken,Avoid/exit,8,-8.0,-6.2,-5.7,35.0,0,,nan,nan,nan
+SVCE,South Valley Cement,8.15,0,3,7,0,2,2,2,16,-13.0,1.0,Broken,Avoid/exit,15,-5.6,-9.4,-5.5,37.0,0,,nan,nan,nan
+ZMID,Zahraa Maadi Investment & Development,6.11,0,5,2,3,2,2,2,16,-13.0,1.0,Broken,Avoid/exit,27,-5.7,-10.3,-5.5,39.7,0,,nan,nan,nan
